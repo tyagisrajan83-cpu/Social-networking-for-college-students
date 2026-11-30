@@ -1,0 +1,409 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>CampusConnect - Student Community</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Main Heading -->
+    <section class="heading">
+        <div class="tag">✨ Your Campus. Smarter Together.</div>
+
+        <h1>Learn. Share. <span>Succeed.</span></h1>
+
+        <p>Join a community of students and grow together.</p>
+    </section>
+
+
+    <!-- Main Dashboard -->
+    <div class="dashboard">
+
+        <!-- LEFT SIDEBAR -->
+        <aside class="sidebar">
+
+            <div class="logo">
+                <div class="logo-icon">C</div>
+
+                <div>
+                    <h2>Campus<span>Connect</span></h2>
+                    <small>STUDENT COMMUNITY</small>
+                </div>
+            </div>
+
+            <div class="student-label">STUDENT</div>
+
+            <div class="menu-heading">OVERVIEW</div>
+
+            <a href="#home" class="menu-link active">🏠 Home</a>
+
+            <div class="menu-heading">STUDY</div>
+
+            <a href="#courses" class="menu-link">📚 Courses</a>
+            <a href="#tools" class="menu-link">✨ Tools</a>
+
+            <div class="menu-heading">COMMUNICATION</div>
+
+            <a href="#search" class="menu-link">🔍 Search</a>
+            <a href="#feed" class="menu-link">📰 Blog & Feed</a>
+
+            <div class="menu-heading">ACCOUNT</div>
+
+            <a href="#profile" class="menu-link">👤 Profile</a>
+            <a href="#events" class="menu-link">📅 Events</a>
+            <a href="#messages" class="menu-link">💬 Messages</a>
+
+            <div class="sidebar-bottom">
+                <div class="avatar">ST</div>
+
+                <div>
+                    <strong>Srajan Tyagi</strong>
+                    <small>B.Tech Student</small>
+                </div>
+            </div>
+
+        </aside>
+
+
+        <!-- CENTER CONTENT -->
+        <main class="main-area" id="home">
+
+            <!-- Feed Tabs -->
+            <div class="feed-tabs">
+
+                <button class="tab-btn active" data-tab="university">
+                    🏫 My University
+                </button>
+
+                <button class="tab-btn" data-tab="all">
+                    🌐 Across Universities
+                </button>
+
+            </div>
+
+
+            <!-- Search -->
+            <div class="search-box" id="search">
+                <input type="text" id="searchInput"
+                    placeholder="Search posts, students or courses...">
+                <button id="searchBtn">Search</button>
+            </div>
+
+
+            <!-- Create Post -->
+            <section class="create-post">
+
+                <div class="avatar">ST</div>
+
+                <div class="post-input-area">
+                    <textarea id="postInput"
+                        placeholder="Share a note, handout, or past question..."></textarea>
+
+                    <div class="post-tools">
+                        <span>📷 Photo</span>
+                        <span>🔗 Link</span>
+                        <span>☑ Resource</span>
+                        <span>📝 Text</span>
+
+                        <button id="publishBtn">Post</button>
+                    </div>
+                </div>
+
+            </section>
+
+
+            <!-- Posts Heading -->
+            <div class="feed-heading">
+                <h3>Latest Posts</h3>
+                <span>Community Updates</span>
+            </div>
+
+
+            <!-- Post 1 -->
+            <article class="post-card" data-type="university">
+
+                <div class="post-top">
+                    <div class="avatar purple">EO</div>
+
+                    <div class="user-info">
+                        <h3>Esther Olowu <span class="verified">✓</span></h3>
+                        <small>@esther.olowu24 · 2 hours ago</small>
+                        <small>🏫 My University</small>
+                    </div>
+
+                    <button class="more-btn">•••</button>
+                </div>
+
+                <div class="post-tags">
+                    <span>DSA101</span>
+                    <span>NOTES</span>
+                </div>
+
+                <h3 class="post-title">Data Structures - Unit 3 Notes</h3>
+
+                <p>
+                    Complete notes for Data Structures Unit 3.
+                    Includes Stack, Queue, Linked List and important
+                    exam questions.
+                </p>
+
+                <div class="file-box">
+                    <div class="pdf-icon">PDF</div>
+
+                    <div class="file-info">
+                        <strong>Data Structures Notes.pdf</strong>
+                        <small>Study material shared with students</small>
+                    </div>
+
+                    <span class="file-size">2.4 MB</span>
+                </div>
+
+                <div class="post-footer">
+                    <button class="like-btn">♡ <span>47</span></button>
+                    <button class="comment-btn">💬 <span>12</span></button>
+                    <button class="share-btn">↗ Share</button>
+                </div>
+
+            </article>
+
+
+            <!-- Post 2 -->
+            <article class="post-card" data-type="university">
+
+                <div class="post-top">
+                    <div class="avatar green">AV</div>
+
+                    <div class="user-info">
+                        <h3>Aman Verma <span class="verified">✓</span></h3>
+                        <small>@aman.verma · 4 hours ago</small>
+                        <small>🏫 My University</small>
+                    </div>
+
+                    <button class="more-btn">•••</button>
+                </div>
+
+                <div class="post-tags">
+                    <span>EVENT</span>
+                    <span>CODING CLUB</span>
+                </div>
+
+                <h3 class="post-title">College Coding Competition</h3>
+
+                <p>
+                    Our coding club is organizing a programming
+                    competition this Friday. Interested students
+                    can register now!
+                </p>
+
+                <div class="post-footer">
+                    <button class="like-btn">♡ <span>32</span></button>
+                    <button class="comment-btn">💬 <span>8</span></button>
+                    <button class="share-btn">↗ Share</button>
+                </div>
+
+            </article>
+
+
+            <!-- Post 3 -->
+            <article class="post-card" data-type="all">
+
+                <div class="post-top">
+                    <div class="avatar orange">RS</div>
+
+                    <div class="user-info">
+                        <h3>Riya Sharma</h3>
+                        <small>@riya.sharma · 6 hours ago</small>
+                        <small>🌐 Across Universities</small>
+                    </div>
+
+                    <button class="more-btn">•••</button>
+                </div>
+
+                <div class="post-tags">
+                    <span>PYTHON</span>
+                    <span>LEARNING</span>
+                </div>
+
+                <h3 class="post-title">Python Practice Questions</h3>
+
+                <p>
+                    Sharing some useful Python programming questions
+                    for beginners. Practice daily and improve your skills!
+                </p>
+
+                <div class="post-footer">
+                    <button class="like-btn">♡ <span>25</span></button>
+                    <button class="comment-btn">💬 <span>6</span></button>
+                    <button class="share-btn">↗ Share</button>
+                </div>
+
+            </article>
+
+            <div id="emptyMessage">
+                No posts found.
+            </div>
+
+        </main>
+
+
+        <!-- RIGHT SIDEBAR -->
+        <aside class="right-sidebar">
+
+            <!-- Trending -->
+            <section class="right-card">
+
+                <h3>📈 Trending on Campus</h3>
+
+                <div class="trend-item">
+                    <div>
+                        <strong>Data Structures</strong>
+                        <small>Trending in Computer Science</small>
+                    </div>
+                    <span>2,845</span>
+                </div>
+
+                <div class="trend-item">
+                    <div>
+                        <strong>Exam Timetable</strong>
+                        <small>Trending in My University</small>
+                    </div>
+                    <span>2,102</span>
+                </div>
+
+                <div class="trend-item">
+                    <div>
+                        <strong>Past Questions</strong>
+                        <small>Trending in Study Resources</small>
+                    </div>
+                    <span>1,732</span>
+                </div>
+
+                <div class="trend-item">
+                    <div>
+                        <strong>Final Year Project</strong>
+                        <small>Trending in Engineering</small>
+                    </div>
+                    <span>1,284</span>
+                </div>
+
+                <a href="#courses" class="view-link">Show more →</a>
+
+            </section>
+
+
+            <!-- Contributors -->
+            <section class="right-card" id="profile">
+
+                <h3>👥 Top Contributors</h3>
+
+                <div class="person">
+                    <div class="avatar pink">SO</div>
+
+                    <div class="person-info">
+                        <strong>Sarah O.</strong>
+                        <small>Computer Science</small>
+                    </div>
+
+                    <button class="follow-btn">Follow</button>
+                </div>
+
+                <div class="person">
+                    <div class="avatar purple">CS</div>
+
+                    <div class="person-info">
+                        <strong>Computer Science Dept.</strong>
+                        <small>@cs_dept</small>
+                    </div>
+
+                    <button class="follow-btn">Follow</button>
+                </div>
+
+                <div class="person">
+                    <div class="avatar blue">MT</div>
+
+                    <div class="person-info">
+                        <strong>Michael T.</strong>
+                        <small>Mechanical Engineering</small>
+                    </div>
+
+                    <button class="follow-btn">Follow</button>
+                </div>
+
+            </section>
+
+
+            <!-- Courses -->
+            <section class="right-card" id="courses">
+
+                <h3>📚 Trending Courses</h3>
+
+                <div class="course-item">
+                    <span>CSC203</span>
+                    <strong>Data Structures</strong>
+                    <small>2.8K</small>
+                </div>
+
+                <div class="course-item">
+                    <span>MTH201</span>
+                    <strong>Calculus II</strong>
+                    <small>2.1K</small>
+                </div>
+
+                <div class="course-item">
+                    <span>PHY101</span>
+                    <strong>Mechanics</strong>
+                    <small>1.9K</small>
+                </div>
+
+                <div class="course-item">
+                    <span>GST101</span>
+                    <strong>Communication Skills</strong>
+                    <small>1.6K</small>
+                </div>
+
+                <a href="#courses" class="view-link">View all courses →</a>
+
+            </section>
+
+
+            <!-- Events -->
+            <section class="right-card" id="events">
+
+                <h3>📅 Upcoming Events</h3>
+
+                <div class="event-item">
+                    <strong>College Hackathon</strong>
+                    <small>15 December · Main Auditorium</small>
+                </div>
+
+                <div class="event-item">
+                    <strong>Coding Workshop</strong>
+                    <small>20 December · Computer Lab</small>
+                </div>
+
+            </section>
+
+        </aside>
+
+    </div>
+
+
+    <!-- Footer -->
+    <footer>
+        <h3>CampusConnect</h3>
+        <p>Learn. Share. Succeed.</p>
+        <p>Prepared by Srajan Tyagi | B.Tech</p>
+        <p>© 2026 CampusConnect. All Rights Reserved.</p>
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
